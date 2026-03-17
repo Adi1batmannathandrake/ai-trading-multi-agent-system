@@ -1,0 +1,10 @@
+streamlit
+pandas
+yfinance
+langchain
+langgraph
+requests
+python-dotenv
+psycopg2-binary
+sqlalchemy
+langfuse
